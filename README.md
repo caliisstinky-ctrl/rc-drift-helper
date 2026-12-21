@@ -23,7 +23,14 @@ Prices in the picker are rough estimates, check the retailer. Stats are modeled 
 
 ## Status
 
-v0.4.3 tester pre-release. The app still shows its old name, RC Drift Hub, inside; rename lands in a later build. Source push and a donate link are still to come.
+v0.4.3 tester pre-release. The app still shows its old name, RC Drift Hub, inside; rename lands in a later build. Source push is still to come.
+
+## Support ☕
+
+RC Drift Helper is free and open source. If it helps your setup, you can
+tip on Ko-fi: **[ko-fi.com/funsizedcali](https://ko-fi.com/funsizedcali)**.
+Tips help top up Muse credits for updates. No pressure — feedback and
+fix suggestions for the group help too.
 
 ## License
 
