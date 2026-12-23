@@ -36,7 +36,7 @@ Built for our group: Sakura and Spec-R S1 folks, AWD street cars, and anyone fig
 
 ## 📲 Install
 
-1. Download `rc-drift-helper-v0.7.apk` from the [latest release](../../releases/latest).
+1. Download `rc-drift-helper-v0.7.0.apk` from the [latest release](../../releases/latest).
 2. Open it on your Android phone (8.0+).
 3. Android will warn about installing from an unknown source. Allow installs for that app (Files/Chrome) when prompted, then install.
 
