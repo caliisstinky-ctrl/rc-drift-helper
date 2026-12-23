@@ -12,7 +12,7 @@
 # 🏎️ RC Drift Helper
 
 ![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/version-v0.7-blue?style=flat-square)
+![Version](https://img.shields.io/badge/version-v0.7.0-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
 **RC drift car build and tuning helper for Android.**
